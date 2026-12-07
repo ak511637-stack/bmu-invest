@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMU INVEST</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f5f9;color:#172033}
+header{background:#102b46;color:white;padding:22px;text-align:center}
+header h1{margin:0;color:#36d69a}
+.container{max-width:500px;margin:auto;padding:18px}
+.card{background:white;border-radius:15px;padding:18px;margin-bottom:15px;box-shadow:0 3px 12px #0001}
+.balance{background:linear-gradient(120deg,#102b46,#167b68);color:white}
+.balance h2{font-size:30px;margin:10px 0}
+button{background:#087d61;color:white;border:0;border-radius:9px;padding:13px;width:100%;font-size:16px;margin-top:10px}
+input{width:100%;padding:12px;border:1px solid #ccd5df;border-radius:8px;margin-top:8px}
+nav{display:flex;justify-content:space-around;background:white;padding:15px;position:sticky;bottom:0}
+nav a{color:#087d61;text-decoration:none;font-size:13px}
+.small{color:#64748b;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>BMU INVEST</h1>
+<p>Your Demo Investment Dashboard</p>
+</header>
+<div class="container">
+<div class="card balance">
+<p>Demo Wallet Balance</p>
+<h2 id="balance">₹10,000</h2>
+<p>यह केवल काल्पनिक डेमो बैलेंस है</p>
+</div>
+<div class="card">
+<h3>My Account</h3>
+<input id="username" placeholder="अपना नाम लिखें">
+<button onclick="login()">Continue</button>
+<p id="welcome"></p>
+</div>
+<div class="card">
+<h3>Demo Investment Plans</h3>
+<p>Starter Plan — ₹500 (काल्पनिक)</p>
+<button onclick="invest(500)">Try Demo</button>
+<p>Silver Plan — ₹1,000 (काल्पनिक)</p>
+<button onclick="invest(1000)">Try Demo</button>
+<p>Gold Plan — ₹2,000 (काल्पनिक)</p>
+<button onclick="invest(2000)">Try Demo</button>
+<p class="small">ये वास्तविक निवेश या कमाई के प्लान नहीं हैं।</p>
+</div>
+<div class="card">
+<h3>UPI Payment Demo</h3>
+<p>यहाँ भविष्य में अधिकृत पेमेंट सुविधा जोड़ी जाएगी।</p>
+<button onclick="alert('Demo only: कोई वास्तविक भुगतान नहीं हुआ।')">Test Payment</button>
+</div>
+</div>
+<nav>
+<a href="#">Home</a>
+<a href="#username">Account</a>
+<a href="#">Plans</a>
+</nav>
+<script>
+function login(){
+let n=document.getElementById('username').value.trim();
+if(!n){alert('अपना नाम लिखें');return;}
+document.getElementById('welcome').innerText='Welcome, '+n+'!';
+}
+function invest(amount){
+alert('₹'+amount+' का यह केवल डेमो चयन है। कोई पैसा नहीं कटा।');
+}
+</script>
+</body>
+</html>
